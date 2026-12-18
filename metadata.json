@@ -1,0 +1,8 @@
+{
+  "name": "Maison Al-Areeq | Haute Parfumerie GCC",
+  "description": "Configurable luxury perfume e-commerce platform for all GCC countries with Arabic RTL & English LTR support, multi-currency checkout, and administration console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
